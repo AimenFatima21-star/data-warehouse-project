@@ -1,0 +1,36 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "connectionTimeoutMillis": 10000,
+                "statement_timeout": 60000
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "warehouse_project",
+            "group": "Data Warehouse",
+            "database": "warehouse",
+            "username": "postgres"
+        },
+        {
+            "pgOptions": {
+                "statement_timeout": 120000,
+                "connectionTimeoutMillis": 10000
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 5432,
+            "askForPassword": true,
+            "driver": "PostgreSQL",
+            "name": "warehouse_project01",
+            "group": "Data Warehouse",
+            "database": "warehouse",
+            "username": "postgres",
+            "connectionTimeout": 10000
+        }
+    ]
+}

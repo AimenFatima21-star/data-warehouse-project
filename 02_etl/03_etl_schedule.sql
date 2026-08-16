@@ -1,0 +1,5 @@
+-- Demonstrate window functions
+-- Rolling averages
+-- Rankings
+-- Period-over-period comparisons
+-- Cohort analysis
