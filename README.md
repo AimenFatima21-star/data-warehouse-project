@@ -86,18 +86,4 @@ The warehouse exposes powerful analytical capabilities through SQL window functi
 
 ---
 
-## How to Run
 
-### Prerequisites
-- PostgreSQL 13 or later
-- `psql` command-line client
-- Sufficient disk space for data and WAL archives
-- (For replication) Two or more PostgreSQL instances with network connectivity
-
-### Step-by-Step Setup
-
-**Step 1 — Clone the repository**
-
-```bash
-git clone https://github.com/<your-org>/data-warehouse-project.git
-cd data-warehouse-project
